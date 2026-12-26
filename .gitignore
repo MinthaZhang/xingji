@@ -1,0 +1,13 @@
+# 构建 / 调试产物
+_work/
+.deploy/
+.ghkey/
+xingji-single/
+xingji-single.html
+
+# 系统杂项
+.DS_Store
+Thumbs.db
+desktop.ini
+__pycache__/
+*.pyc
